@@ -18,8 +18,3 @@ if (today.month, today.day) < (birth_date.month, birth_date.day):
 
 # Find day of the week
 day_of_birth = birth_date.strftime("%A")
-
-# Display results
-print("\nDate of Birth:", birth_date)
-print("Day of Birth :", day_of_birth)
-print("Current Age  :", age, "years")
